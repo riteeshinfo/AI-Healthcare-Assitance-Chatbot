@@ -9,9 +9,7 @@ Welcome to the AI Healthcare Assistance Chatbot repository! This project aims to
 - [Usage](#usage)
 - [Project Structure](#project-structure)
 - [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
-
+- 
 ## Project Overview
 
 This project uses advanced AI and machine learning techniques to build a chatbot that can assist with health-related queries. The chatbot extracts and analyzes information from medical documents and provides precise and clear answers based on the context provided.
@@ -101,20 +99,7 @@ Contributions are welcome! Please follow these steps to contribute:
 4. Push to the branch: `git push origin feature-branch`
 5. Submit a pull request.
 
-## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-## Contact
-
-For any inquiries or suggestions, please reach out:
-
-- **LinkedIn**: [Muhammad Ghulam Jillani](https://pk.linkedin.com/in/jillanisofttech)
-- **Kaggle**: [Jillani SoftTech](https://www.kaggle.com/jillanisofttech)
-- **Medium**: [Jillani SoftTech](https://jillanisofttech.medium.com/)
-- **GitHub**: [MGJillaniMughal](https://github.com/MGJillaniMughal)
-- **Portfolio**: [Muhammad Ghulam Jillani](https://mgjillanimughal.github.io/)
-
----
 
 Thank you for visiting this project! If you find it useful, please give it a star ⭐ on GitHub.
